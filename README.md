@@ -4,7 +4,7 @@
 
 ### I make microcontrollers do useful things
 
-Embedded Systems · IoT · FPGA
+Embedded Systems · IoT
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/harsha-031862257)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshamoideen@gmail.com)
